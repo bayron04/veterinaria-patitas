@@ -7,6 +7,16 @@ Evaluación Final Transversal — **DSY1102 Programación Orientada a Objetos**,
 - **Persistencia:** patrón DAO/Repository sobre **MySQL** con JDBC y sentencias parametrizadas
 - **Caso de negocio:** la veterinaria atiende perros, gatos y animales exóticos. Cada tipo tiene datos propios y un costo de consulta distinto.
 
+
+## Integrantes
+
+| Integrante | Usuario GitHub | Rama de trabajo | Aporte principal |
+|---|---|---|---|
+| Bayron Peñaloza | bayron04 | `feature/modelo-y-bd` | Modelo OOP, excepciones, validador, base de datos, DAO y Repository |
+| Yasna Prado | yasnita20 | `feature/interfaz-javafx` | Clase de inicio JavaFX, vistas FXML, estilos y controladores MVC |
+
+Repositorio: https://github.com/bayron04/veterinaria-patitas
+
 ---
 
 ## 1. Requisitos
