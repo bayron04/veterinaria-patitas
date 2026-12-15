@@ -1,0 +1,73 @@
+/* Estilos de la aplicación Veterinaria Patitas */
+
+.root {
+    -fx-font-family: "Segoe UI", "Helvetica", sans-serif;
+    -fx-font-size: 13px;
+    -fx-base: #f4f6f8;
+    -fx-accent: #2a7f62;
+    -fx-focus-color: #2a7f62;
+}
+
+.raiz {
+    -fx-background-color: #f4f6f8;
+}
+
+.encabezado {
+    -fx-background-color: white;
+    -fx-border-color: transparent transparent #dde3e8 transparent;
+}
+
+.titulo {
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1f5c48;
+}
+
+.subtitulo {
+    -fx-text-fill: #6b7785;
+}
+
+.titulo-formulario {
+    -fx-font-size: 17px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #1f5c48;
+}
+
+.formulario {
+    -fx-background-color: white;
+}
+
+.boton-primario {
+    -fx-background-color: #2a7f62;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+
+.boton-primario:hover {
+    -fx-background-color: #23694f;
+}
+
+.boton-peligro {
+    -fx-text-fill: #b3261e;
+}
+
+.table-view {
+    -fx-background-color: white;
+}
+
+.pie {
+    -fx-background-color: transparent;
+}
+
+.detalle {
+    -fx-text-fill: #33404d;
+}
+
+.resumen {
+    -fx-font-weight: bold;
+    -fx-text-fill: #1f5c48;
+}
+
+.errores {
+    -fx-text-fill: #b3261e;
+}
